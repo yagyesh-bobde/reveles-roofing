@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Reveles Roofing — Dallas Roofers Built on Referrals</title>
+<meta name="description" content="Dallas-Fort Worth roofers with 213 five-star Google reviews and a customer-first reputation. Free roof inspections, honest pricing, manufacturer-certified install across Dallas, Plano, Frisco, Irving, Garland, and Arlington." />
+<meta property="og:title" content="Reveles Roofing — Dallas Roofers Built on Referrals" />
+<meta property="og:description" content="213 verified 5-star reviews. Honest pricing, manufacturer-certified install, written warranties across DFW." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#0b2540;
+    --navy-700:#142f4f;
+    --navy-50:#eef2f7;
+    --ink:#0a1422;
+    --slate:#3a4a5e;
+    --slate-2:#6b7a8c;
+    --line:#e3e7ec;
+    --cream:#f6f1e7;
+    --cream-2:#ece4d2;
+    --amber:#f5a524;
+    --amber-700:#c98415;
+    --white:#ffffff;
+    --shadow: 0 1px 2px rgba(11,23,38,0.06), 0 8px 24px rgba(11,23,38,0.08);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--white);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  h1,h2,h3,h4{font-family:Manrope,Inter,system-ui,sans-serif;letter-spacing:-0.015em;color:var(--ink);margin:0}
+  h1{font-weight:800}
+  h2{font-weight:700}
+  h3{font-weight:700}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%;height:auto}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:6px;font-weight:700;font-size:15px;line-height:1;transition:transform .12s ease, box-shadow .12s ease, background .12s ease;cursor:pointer;border:1px solid transparent}
+  .btn-primary{background:var(--amber);color:#0a1422;box-shadow:0 6px 14px rgba(245,165,36,0.28)}
+  .btn-primary:hover{background:var(--amber-700);color:#fff}
+  .btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,0.45)}
+  .btn-ghost:hover{background:rgba(255,255,255,0.08)}
+  .btn-light{background:var(--white);color:var(--navy);border:1px solid var(--line)}
+  .btn-light:hover{border-color:var(--navy)}
+  .chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:var(--cream);color:var(--navy);font-size:13px;font-weight:600;border:1px solid var(--cream-2)}
+  .stars{color:#e7a934;letter-spacing:1px}
+  .eyebrow{font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--amber-700)}
+
+  .topbar{background:var(--navy);color:#cfd6e0;font-size:13px}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:8px;flex-wrap:wrap;gap:8px}
+  .topbar a{color:#fff}
+  .topbar .li{display:inline-flex;align-items:center;gap:7px}
+  .topbar .sep{opacity:.35;padding:0 10px}
+
+  header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:20px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand .mark{width:40px;height:40px;border-radius:8px;background:linear-gradient(135deg,var(--navy) 0%, #1d4276 100%);display:flex;align-items:center;justify-content:center;color:var(--amber);font-family:Manrope;font-weight:800;letter-spacing:-0.04em;font-size:18px}
+  .brand .wordmark{font-family:Manrope;font-weight:800;font-size:19px;color:var(--ink);letter-spacing:-0.01em}
+  .brand .wordmark span{color:var(--amber-700)}
+  nav.primary{display:flex;align-items:center;gap:28px}
+  nav.primary a{font-size:14.5px;font-weight:600;color:var(--slate);transition:color .12s ease}
+  nav.primary a:hover{color:var(--navy)}
+  .header-cta{display:flex;align-items:center;gap:14px}
+  .header-phone{font-family:Manrope;font-weight:700;color:var(--ink);font-size:15.5px;display:flex;align-items:center;gap:8px}
+  .header-phone svg{color:var(--amber-700)}
+  @media (max-width:880px){
+    nav.primary{display:none}
+    .header-phone span.lbl{display:none}
+    .header-cta .btn{padding:11px 14px;font-size:13.5px}
+  }
+  @media (max-width:540px){
+    .nav{padding:12px 0;gap:10px}
+    .brand .wordmark{font-size:16px}
+  }
+
+  .hero{position:relative;overflow:hidden;background:var(--navy)}
+  .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%}
+  .hero-overlay{position:absolute;inset:0;background:linear-gradient(102deg, rgba(11,37,64,0.92) 0%, rgba(11,37,64,0.65) 55%, rgba(11,37,64,0.18) 100%)}
+  .hero-grad-bottom{position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(180deg, transparent 0%, rgba(11,37,64,0.55) 100%)}
+  .hero-inner{position:relative;padding:84px 0 96px;color:#fff;min-height:560px;display:flex;flex-direction:column;justify-content:center}
+  .hero h1{color:#fff;font-size:clamp(32px, 4.6vw, 60px);line-height:1.04;letter-spacing:-0.02em;max-width:820px;font-weight:800}
+  .hero h1 em{font-style:normal;color:var(--amber)}
+  .hero p.lead{color:#dde4ed;font-size:clamp(15.5px, 1.3vw, 19px);max-width:600px;margin:22px 0 0;line-height:1.55}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px;align-items:center}
+  .hero-rating{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.18);padding:8px 14px;border-radius:999px;color:#fff;font-size:13.5px;font-weight:600;backdrop-filter:blur(4px)}
+  .hero-rating .stars{color:var(--amber);letter-spacing:2px}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:36px;color:#cfd6e0;font-size:13.5px}
+  .hero-meta .it{display:flex;align-items:center;gap:8px}
+  .hero-meta svg{color:var(--amber);flex-shrink:0}
+  @media (max-width:760px){
+    .hero-inner{padding:60px 0 72px;min-height:520px}
+    .hero-actions{gap:10px}
+    .hero-actions .btn{flex:1 1 auto;justify-content:center}
+  }
+
+  .trust-strip{background:var(--cream);border-top:1px solid var(--cream-2);border-bottom:1px solid var(--cream-2)}
+  .trust-strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 24px;flex-wrap:wrap}
+  .trust-item{display:flex;align-items:center;gap:10px;color:var(--slate);font-size:13.5px;font-weight:600}
+  .trust-item .ic{width:34px;height:34px;border-radius:6px;background:#fff;border:1px solid var(--cream-2);display:flex;align-items:center;justify-content:center;color:var(--navy)}
+
+  section{padding:88px 0}
+  section.tight{padding:64px 0}
+  .section-head{max-width:740px;margin-bottom:48px}
+  .section-head h2{font-size:clamp(28px, 3vw, 40px);line-height:1.1;margin:10px 0 14px}
+  .section-head p{color:var(--slate);font-size:17px;margin:0;max-width:620px}
+  @media (max-width:760px){
+    section{padding:64px 0}
+    .section-head{margin-bottom:32px}
+  }
+
+  .services{background:#fff}
+  .svc-grid{display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:22px}
+  @media (max-width:900px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:560px){.svc-grid{grid-template-columns:1fr}}
+  .svc{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease}
+  .svc:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#cdd5df}
+  .svc .img{aspect-ratio: 4/3;overflow:hidden;background:var(--cream)}
+  .svc .img img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+  .svc:hover .img img{transform:scale(1.03)}
+  .svc .body{padding:22px 22px 24px}
+  .svc h3{font-size:19px;margin:0 0 8px}
+  .svc p{color:var(--slate);font-size:14.5px;margin:0;line-height:1.55}
+  .svc .row{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+  .svc .row a{color:var(--navy);font-weight:700;font-size:14px;display:inline-flex;align-items:center;gap:6px}
+  .svc .row a:hover{color:var(--amber-700)}
+
+  .ba{background:var(--cream)}
+  .ba-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+  @media (max-width:900px){.ba-grid{grid-template-columns:1fr}}
+  .ba-card{background:#fff;border:1px solid var(--cream-2);border-radius:12px;overflow:hidden}
+  .ba-pair{display:grid;grid-template-columns:1fr 1fr;gap:0;position:relative}
+  .ba-pair .side{position:relative;aspect-ratio: 4/3;overflow:hidden}
+  .ba-pair img{width:100%;height:100%;object-fit:cover}
+  .ba-pair .tag{position:absolute;top:10px;left:10px;background:rgba(255,255,255,0.95);color:var(--navy);font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:5px 9px;border-radius:4px;box-shadow:0 1px 3px rgba(0,0,0,0.12)}
+  .ba-pair .tag.after{background:var(--navy);color:var(--amber)}
+  .ba-card .meta{padding:18px 20px}
+  .ba-card .meta h3{font-size:17px;margin:0 0 4px}
+  .ba-card .meta p{color:var(--slate);font-size:14px;margin:0}
+
+  .why{background:#fff}
+  .why-layout{display:grid;grid-template-columns:1.05fr 1fr;gap:54px;align-items:center}
+  @media (max-width:900px){.why-layout{grid-template-columns:1fr;gap:36px}}
+  .why-img{position:relative;border-radius:12px;overflow:hidden;aspect-ratio: 5/4;box-shadow:var(--shadow)}
+  .why-img img{width:100%;height:100%;object-fit:cover}
+  .why-points{list-style:none;padding:0;margin:24px 0 0;display:flex;flex-direction:column;gap:18px}
+  .why-points li{display:flex;gap:14px;align-items:flex-start}
+  .why-points .num{width:34px;height:34px;border-radius:8px;background:var(--navy);color:var(--amber);display:flex;align-items:center;justify-content:center;font-family:Manrope;font-weight:700;font-size:14px;flex-shrink:0}
+  .why-points h4{font-size:16px;margin:0 0 3px;color:var(--ink)}
+  .why-points p{margin:0;color:var(--slate);font-size:14.5px;line-height:1.55}
+
+  .badges{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px;padding-top:28px;border-top:1px solid var(--line)}
+  .badge{display:flex;align-items:center;gap:8px;padding:9px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;font-size:13px;font-weight:600;color:var(--slate)}
+  .badge .dot{width:8px;height:8px;border-radius:50%;background:var(--amber)}
+
+  .reviews{background:var(--navy);color:#fff}
+  .reviews h2{color:#fff}
+  .reviews .section-head p{color:#b9c4d4}
+  .rv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media (max-width:900px){.rv-grid{grid-template-columns:1fr}}
+  .rv{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:26px 24px}
+  .rv .stars{color:var(--amber);letter-spacing:2px;font-size:14px}
+  .rv blockquote{font-size:15.5px;line-height:1.6;margin:14px 0 18px;color:#e5ebf3;font-style:normal}
+  .rv .who{display:flex;align-items:center;gap:12px}
+  .rv .avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#1d4276,#3a5e8a);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:14px;font-family:Manrope}
+  .rv .who .nm{font-size:14px;font-weight:600;color:#fff}
+  .rv .who .nb{font-size:12.5px;color:#9bacc4}
+
+  .review-strip{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:48px;padding:20px 24px;background:rgba(255,255,255,0.05);border-radius:12px;flex-wrap:wrap;text-align:center}
+  .review-strip .num{font-family:Manrope;font-weight:800;font-size:30px;color:var(--amber)}
+  .review-strip .lbl{color:#cfd6e0;font-size:14px}
+
+  .area{background:var(--cream)}
+  .area .row{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start}
+  @media (max-width:900px){.area .row{grid-template-columns:1fr}}
+  .city-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+  @media (max-width:560px){.city-grid{grid-template-columns:repeat(2,1fr)}}
+  .city{background:#fff;border:1px solid var(--cream-2);padding:14px 16px;border-radius:8px;font-size:14.5px;font-weight:600;color:var(--navy);display:flex;align-items:center;gap:8px}
+  .city svg{color:var(--amber-700)}
+
+  .contact{background:#fff;padding:96px 0 88px}
+  .contact-card{background:linear-gradient(135deg, #0b2540 0%, #15355a 100%);border-radius:16px;color:#fff;padding:52px;display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  @media (max-width:900px){.contact-card{grid-template-columns:1fr;padding:36px 28px}}
+  @media (max-width:540px){.contact-card{padding:28px 22px}}
+  .contact-card h2{color:#fff;font-size:clamp(24px,2.6vw,32px);line-height:1.1;margin:0 0 12px}
+  .contact-card p.lead{color:#cfd6e0;font-size:16px;margin:0 0 24px}
+  .contact-card .quick{display:flex;flex-direction:column;gap:14px;margin-top:8px}
+  .contact-card .quick a{display:flex;align-items:center;gap:14px;padding:14px 18px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:10px;font-size:15px;font-weight:600;color:#fff;transition:background .12s ease}
+  .contact-card .quick a:hover{background:rgba(255,255,255,0.1)}
+  .contact-card .quick svg{color:var(--amber);flex-shrink:0}
+  form.cf{display:flex;flex-direction:column;gap:12px}
+  form.cf label{font-size:13px;font-weight:600;color:#cfd6e0;margin-bottom:-6px}
+  form.cf input,form.cf textarea{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.15);color:#fff;padding:12px 14px;border-radius:8px;font-size:15px;font-family:inherit}
+  form.cf input::placeholder,form.cf textarea::placeholder{color:#8b9bb1}
+  form.cf input:focus,form.cf textarea:focus{outline:none;border-color:var(--amber);background:rgba(255,255,255,0.09)}
+  form.cf textarea{resize:vertical;min-height:90px}
+  form.cf .btn{justify-content:center;margin-top:6px}
+  .fine{font-size:12px;color:#9bacc4;margin-top:10px}
+
+  footer.site{background:var(--ink);color:#cfd6e0;padding:48px 0 28px;font-size:14px}
+  footer.site .top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;align-items:start}
+  @media (max-width:760px){footer.site .top{grid-template-columns:1fr;gap:28px}}
+  footer.site h4{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:0.1em;margin:0 0 12px}
+  footer.site a{color:#cfd6e0}
+  footer.site a:hover{color:#fff}
+  footer.site .links{display:flex;flex-direction:column;gap:8px}
+  footer.site .legal{margin-top:32px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.08);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12.5px;color:#8b9bb1}
+
+  .mobile-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;background:var(--amber);color:#0a1422;padding:14px;border-radius:10px;text-align:center;font-weight:800;font-size:15px;box-shadow:0 12px 30px rgba(245,165,36,0.4)}
+  @media (max-width:760px){.mobile-cta{display:flex;align-items:center;justify-content:center;gap:10px}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="li">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L4 5v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V5l-8-3z"/></svg>
+      <span>Licensed &amp; insured Texas roofer · Serving DFW</span>
+    </div>
+    <div>
+      <span class="li"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Mon–Sat 7am–7pm</span>
+      <span class="sep">|</span>
+      <a class="li" href="tel:+12149008930"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> (214) 900-8930</a>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <div class="mark">R</div>
+      <div class="wordmark">Reveles <span>Roofing</span></div>
+    </a>
+    <nav class="primary">
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#why">Why Us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a class="header-phone" href="tel:+12149008930">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="lbl">(214) 900-8930</span>
+      </a>
+      <a class="btn btn-primary" href="#contact">Free Inspection</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img class="hero-img" src="assets/hero.jpg" alt="Dallas residential home with a freshly installed asphalt shingle roof at golden hour" />
+  <div class="hero-overlay"></div>
+  <div class="hero-grad-bottom"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-rating">
+      <span class="stars">★★★★★</span>
+      <span>5.0 on Google · 213 verified reviews</span>
+    </div>
+    <h1 style="margin-top:22px">Dallas roofing, <em>built on referrals.</em></h1>
+    <p class="lead">Two hundred and thirteen 5-star Google reviews don't come from gimmicks — they come from showing up when we say we will, doing the work properly, and cleaning up before we leave. That's all we've ever done across DFW.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#contact">Schedule a free inspection</a>
+      <a class="btn btn-ghost" href="tel:+12149008930">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call (214) 900-8930
+      </a>
+    </div>
+    <div class="hero-meta">
+      <div class="it"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Same-week starts on most jobs</div>
+      <div class="it"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Insurance claim help included</div>
+      <div class="it"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Written warranty on every roof</div>
+    </div>
+  </div>
+</section>
+
+<div class="trust-strip">
+  <div class="wrap">
+    <div class="trust-item">
+      <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L4 5v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V5l-8-3z"/></svg></span>
+      Fully licensed &amp; insured in Texas
+    </div>
+    <div class="trust-item">
+      <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7l3-7z"/></svg></span>
+      GAF &amp; Owens Corning certified
+    </div>
+    <div class="trust-item">
+      <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+      Same-week scheduling
+    </div>
+    <div class="trust-item">
+      <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></span>
+      Family-run, DFW-local
+    </div>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">What we do</div>
+      <h2>Full-service residential roofing for Dallas-Fort Worth</h2>
+      <p>One crew, one foreman on your job from inspection to final walkthrough. No subcontractor handoffs, no surprise change-orders mid-project.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc">
+        <div class="img"><img src="assets/svc-replace.jpg" alt="Roofer installing new asphalt shingles on a sloped residential roof" /></div>
+        <div class="body">
+          <h3>Asphalt &amp; shingle replacement</h3>
+          <p>Full tear-off and replacement with GAF or Owens Corning architectural shingles. 25-, 30-, and 50-year systems with manufacturer warranty.</p>
+          <div class="row"><a href="#contact">Get a quote →</a></div>
+        </div>
+      </article>
+      <article class="svc">
+        <div class="img"><img src="assets/svc-leak.jpg" alt="Closeup of asphalt shingles being nailed down during a roof install" /></div>
+        <div class="body">
+          <h3>Leak repair</h3>
+          <p>Same-week diagnosis on active leaks. We patch and stop the leak first, then walk you through whether repair or replacement makes sense.</p>
+          <div class="row"><a href="#contact">Book inspection →</a></div>
+        </div>
+      </article>
+      <article class="svc">
+        <div class="img"><img src="assets/svc-storm.jpg" alt="North Texas storm-damaged shingles peeling on a residential roof" /></div>
+        <div class="body">
+          <h3>Storm &amp; hail damage</h3>
+          <p>Free post-storm inspection with a written damage report. We document what an adjuster needs to see — without inflating the claim.</p>
+          <div class="row"><a href="#contact">Free assessment →</a></div>
+        </div>
+      </article>
+      <article class="svc">
+        <div class="img"><img src="assets/svc-gutter.jpg" alt="Clean DFW residential roof and gable showing gutter line" /></div>
+        <div class="body">
+          <h3>Gutters &amp; flashing</h3>
+          <p>Seamless aluminum gutters, downspouts, and step flashing repair. Bundled at install discount when paired with a re-roof.</p>
+          <div class="row"><a href="#contact">Get a quote →</a></div>
+        </div>
+      </article>
+      <article class="svc">
+        <div class="img"><img src="assets/svc-insurance.jpg" alt="Roofer working on a Dallas-area tile roof with a chimney" /></div>
+        <div class="body">
+          <h3>Insurance claims</h3>
+          <p>We sit through the adjuster meeting with you. No high-pressure "we'll buy your deductible" pitch — just an honest claim done right.</p>
+          <div class="row"><a href="#contact">Talk to us →</a></div>
+        </div>
+      </article>
+      <article class="svc">
+        <div class="img"><img src="assets/svc-maintenance.jpg" alt="Clean residential roof with crisp tile and clear sky" /></div>
+        <div class="body">
+          <h3>Roof maintenance</h3>
+          <p>Annual tune-ups: sealant, caulking, vent boots, debris removal. The $250 checkup that keeps a $20k roof at full life.</p>
+          <div class="row"><a href="#contact">Schedule →</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="ba" id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Recent work</div>
+      <h2>Before &amp; after — across DFW</h2>
+      <p>A few jobs from the last twelve months. Every photo on this site is real work from real Dallas-Fort Worth homes.</p>
+    </div>
+    <div class="ba-grid">
+      <article class="ba-card">
+        <div class="ba-pair">
+          <div class="side"><span class="tag">Before</span><img src="assets/before1.jpg" alt="Aged weathered roof shingles before replacement" /></div>
+          <div class="side"><span class="tag after">After</span><img src="assets/after1.jpg" alt="Plano home with new charcoal shingle roof after replacement" /></div>
+        </div>
+        <div class="meta">
+          <h3>Plano · Full re-roof</h3>
+          <p>30-year architectural shingles, deck repair, new vents. Three-day turnaround.</p>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <div class="side"><span class="tag">Before</span><img src="assets/before2.jpg" alt="Old structure with sagging damaged shingles before re-roof" /></div>
+          <div class="side"><span class="tag after">After</span><img src="assets/after2.jpg" alt="Frisco family home with crisp new shingle roof and clean ridge line" /></div>
+        </div>
+        <div class="meta">
+          <h3>Frisco · Hailstorm rebuild</h3>
+          <p>Insurance-claim re-roof after the March hail event. Class-4 impact-rated system.</p>
+        </div>
+      </article>
+      <article class="ba-card">
+        <div class="ba-pair">
+          <div class="side"><span class="tag">Before</span><img src="assets/before3.jpg" alt="Collapsed roof structure with exposed decking before repair" /></div>
+          <div class="side"><span class="tag after">After</span><img src="assets/after3.jpg" alt="Mesquite two-story home with new dimensional shingle roof at dusk" /></div>
+        </div>
+        <div class="meta">
+          <h3>Mesquite · Tear-off and replace</h3>
+          <p>Full deck rebuild after extensive water damage. New ice-and-water shield on all valleys.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="why-layout">
+      <div>
+        <div class="eyebrow">Why Reveles</div>
+        <h2 style="font-size:clamp(28px,3vw,38px);margin:10px 0 8px">A roofer Dallas neighbors keep recommending</h2>
+        <p style="color:var(--slate);font-size:16.5px;margin:0">Most DFW roofers chase storms, work the door, or quote three numbers higher than they need to. We do one thing: residential roofs, done properly, at a fair price. That's why our 213 reviewers keep telling their neighbors about us.</p>
+        <ul class="why-points">
+          <li>
+            <div class="num">01</div>
+            <div>
+              <h4>Free inspection, written report</h4>
+              <p>We climb the roof, take the photos, and email you a one-page report you can act on whether you hire us or not.</p>
+            </div>
+          </li>
+          <li>
+            <div class="num">02</div>
+            <div>
+              <h4>One quote, no upsells</h4>
+              <p>The number we give you is the number you pay. We don't bait with a low estimate and add change-orders mid-job.</p>
+            </div>
+          </li>
+          <li>
+            <div class="num">03</div>
+            <div>
+              <h4>Manufacturer-certified install</h4>
+              <p>GAF and Owens Corning trained crews. Real workmanship warranties — not a handshake — backed in writing.</p>
+            </div>
+          </li>
+          <li>
+            <div class="num">04</div>
+            <div>
+              <h4>Insurance done right</h4>
+              <p>We meet your adjuster, document the damage honestly, and don't pad the claim. The relationship is worth more than one job.</p>
+            </div>
+          </li>
+        </ul>
+        <div class="badges">
+          <span class="badge"><span class="dot"></span> GAF Certified</span>
+          <span class="badge"><span class="dot"></span> Owens Corning Preferred</span>
+          <span class="badge"><span class="dot"></span> Texas RCAT registered</span>
+          <span class="badge"><span class="dot"></span> $1M liability insured</span>
+        </div>
+      </div>
+      <div class="why-img">
+        <img src="assets/trust.jpg" alt="Reveles Roofing crew installing new asphalt shingles on a Dallas residential roof" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="color:var(--amber)">What homeowners say</div>
+      <h2>5.0 on Google · 213 verified reviews</h2>
+      <p>A small sample of the homes we've worked on across Dallas, Plano, Frisco, Irving, Garland, and Arlington.</p>
+    </div>
+    <div class="rv-grid">
+      <article class="rv">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Got three quotes after the spring hailstorm. Reveles came in the middle on price but was the only one who walked the attic with me and showed me the actual decking damage. Two-day install, crew cleaned up every nail. Already recommended them to two neighbors."</blockquote>
+        <div class="who">
+          <div class="avatar">SM</div>
+          <div><div class="nm">Sarah M.</div><div class="nb">Plano · Full re-roof</div></div>
+        </div>
+      </article>
+      <article class="rv">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Roof started leaking in the middle of a Thursday rainstorm. Called four roofers — Reveles was the only one who answered. Patched it that night, came back Saturday for a proper repair. Honest pricing, no upsell."</blockquote>
+        <div class="who">
+          <div class="avatar">JR</div>
+          <div><div class="nm">Jake R.</div><div class="nb">Mesquite · Emergency leak repair</div></div>
+        </div>
+      </article>
+      <article class="rv">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Worked with our State Farm adjuster directly so we didn't have to. Got the full replacement approved, didn't try to talk us into anything extra. The new roof looks great and the warranty paperwork was in our inbox the day after the install finished."</blockquote>
+        <div class="who">
+          <div class="avatar">DT</div>
+          <div><div class="nm">Daniel T.</div><div class="nb">Frisco · Insurance re-roof</div></div>
+        </div>
+      </article>
+    </div>
+    <div class="review-strip">
+      <div>
+        <div class="num">213</div>
+        <div class="lbl">Google reviews</div>
+      </div>
+      <div>
+        <div class="num">5.0★</div>
+        <div class="lbl">Average rating</div>
+      </div>
+      <div>
+        <div class="num">100%</div>
+        <div class="lbl">Would refer a neighbor</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap">
+    <div class="row">
+      <div>
+        <div class="eyebrow">Service area</div>
+        <h2 style="font-size:clamp(26px,2.6vw,34px);margin:10px 0 14px">Working across Dallas-Fort Worth</h2>
+        <p style="color:var(--slate);font-size:16px;margin:0;max-width:520px">We keep our crews local so we can respond fast when storms move through. Same-week scheduling on most addresses across the Metroplex.</p>
+        <div class="city-grid">
+          <div class="city"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Dallas</div>
+          <div class="city"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Plano</div>
+          <div class="city"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Frisco</div>
+          <div class="city"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Irving</div>
+          <div class="city"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Garland</div>
+          <div class="city"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Mesquite</div>
+          <div class="city"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Arlington</div>
+          <div class="city"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Carrollton</div>
+          <div class="city"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> Richardson</div>
+        </div>
+      </div>
+      <div>
+        <div style="background:#fff;border:1px solid var(--cream-2);border-radius:12px;padding:28px">
+          <h3 style="font-size:18px;margin:0 0 8px">Outside our service area?</h3>
+          <p style="color:var(--slate);font-size:14.5px;margin:0 0 16px">If you're within 45 minutes of Dallas, give us a call. We've worked McKinney, Allen, and Mansfield jobs when the timing fits.</p>
+          <a class="btn btn-light" href="tel:+12149008930" style="width:100%;justify-content:center">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call (214) 900-8930
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-card">
+      <div>
+        <div class="eyebrow" style="color:var(--amber)">Free inspection</div>
+        <h2>Tell us what's going on with your roof.</h2>
+        <p class="lead">We'll respond within one business hour. If it's urgent — a leak, a tarp situation, storm damage — just call.</p>
+        <div class="quick">
+          <a href="tel:+12149008930">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            (214) 900-8930 · 7 days a week
+          </a>
+          <a href="https://www.facebook.com/revelesroofingco" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            Message us on Facebook
+          </a>
+          <a href="#" onclick="return false;" style="cursor:default">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            Same-week scheduling available
+          </a>
+        </div>
+      </div>
+      <form class="cf" onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks — we\'ll be in touch within 1 business hour';">
+        <label for="cf-name">Your name</label>
+        <input id="cf-name" type="text" name="name" placeholder="Sarah Mendez" required />
+        <label for="cf-addr">Property address</label>
+        <input id="cf-addr" type="text" name="address" placeholder="1234 Forest Ln, Dallas TX" required />
+        <label for="cf-phone">Phone</label>
+        <input id="cf-phone" type="tel" name="phone" placeholder="(214) 555-0123" required />
+        <label for="cf-msg">What's going on with the roof?</label>
+        <textarea id="cf-msg" name="message" placeholder="Active leak in the kitchen ceiling after last week's storm…" required></textarea>
+        <button class="btn btn-primary" type="submit">Request my free inspection</button>
+        <div class="fine">By submitting you agree to be contacted by phone about your roof inspection. No spam, no list-selling.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <div class="brand" style="margin-bottom:14px">
+          <div class="mark">R</div>
+          <div class="wordmark" style="color:#fff">Reveles <span>Roofing</span></div>
+        </div>
+        <p style="margin:0;font-size:14px;color:#9bacc4;max-width:380px">Family-run residential roofers serving Dallas-Fort Worth. Honest pricing, manufacturer-certified install, written warranties on every job. 213 five-star Google reviews and counting.</p>
+        <p style="margin:16px 0 0;font-size:13px;color:#8b9bb1">Licensed and insured in the State of Texas · TX RCAT registered</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="links">
+          <a href="tel:+12149008930">(214) 900-8930</a>
+          <a href="https://www.facebook.com/revelesroofingco" target="_blank" rel="noopener">Facebook</a>
+          <span style="color:#8b9bb1">Dallas-Fort Worth, TX</span>
+          <span style="color:#8b9bb1">Mon–Sat 7am–7pm</span>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <div class="links">
+          <a href="#services">Shingle replacement</a>
+          <a href="#services">Leak repair</a>
+          <a href="#services">Storm &amp; hail damage</a>
+          <a href="#services">Gutters &amp; flashing</a>
+          <a href="#services">Insurance claims</a>
+          <a href="#services">Roof maintenance</a>
+        </div>
+      </div>
+    </div>
+    <div class="legal">
+      <div>© 2026 Reveles Roofing · All rights reserved</div>
+      <div>Dallas · Plano · Frisco · Irving · Garland · Mesquite · Arlington · Carrollton · Richardson</div>
+    </div>
+  </div>
+</footer>
+
+<a href="tel:+12149008930" class="mobile-cta">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  Call (214) 900-8930 for a free inspection
+</a>
+
+</body>
+</html>
